@@ -74,3 +74,9 @@ Teste conectividade PC 02-03
 Teste de conectividade PC 03-02
 
 ![17](https://github.com/user-attachments/assets/26baf8c1-ce54-4b4e-9503-21807e62d45e)
+
+Acesso ao IP do servidor HTTP via browser
+
+![Capturar](https://github.com/user-attachments/assets/fcad5103-8475-4871-829f-6ab9a22226ca)
+
+
