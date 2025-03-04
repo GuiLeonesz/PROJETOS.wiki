@@ -1,4 +1,4 @@
-Configuração de roteamento básico, por meio do Cisco IOS com conectividade ponta a ponta entre os dispositivos das LANs e o servidor remoto
+Configuração de roteamento básico, por meio do Cisco IOS com conectividade ponta a ponta entre os dispositivos das LANs e o servidor remoto.
 
 **Tabela de Endereçamento:**
 
