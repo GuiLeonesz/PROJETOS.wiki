@@ -32,7 +32,7 @@ Comandos utilizados:
 
 **R1(config)#interface gigabitEthernet 0/0**
 
-**R1(config-if)#ip address 192.168.10.1 255.255.255.0**
+**R1(config-if)#ip address -- **
 
 **R1(config-if)#no shutdown**
 
@@ -40,7 +40,7 @@ Comandos utilizados:
 
 **R1(config)#interface gigabitEthernet 0/1**
 
-**R1(config-if)#ip address 200.200.200.1 255.255.255.0**
+**R1(config-if)#ip address --**
 
 **R1(config-if)#no shutdown**
 
